@@ -1,10 +1,10 @@
 class ClaudeCodeNotifier < Formula
   desc "macOS desktop notifications for Claude Code agent stops"
   homepage "https://github.com/nasrat-v/claude-code-notifier"
-  url "https://github.com/nasrat-v/claude-code-notifier/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "103859db85ae555b74d234e9c69775339c36d40d6a3da779be101885240f2439"
+  url "https://github.com/nasrat-v/claude-code-notifier/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "3742e47ae48aae189bf04aba3b5cf4e6542a8bf56fd7a6c5960f6a254fcbba1e"
   license "MIT"
-  version "0.1.0"
+  version "0.1.1"
 
   depends_on "jq"
   depends_on "terminal-notifier"
